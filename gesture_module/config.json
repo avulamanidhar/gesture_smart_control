@@ -1,0 +1,9 @@
+{
+  "gestures": {
+    "VOLUME_UP":   { "action": "volume_up",   "description": "Thumb up" },
+    "VOLUME_DOWN": { "action": "volume_down",  "description": "Thumb down" },
+    "PLAY_PAUSE":  { "action": "play_pause",   "description": "Open palm" },
+    "NEXT_TRACK":  { "action": "next_track",   "description": "Swipe right (index only)" },
+    "STOP":        { "action": "stop",          "description": "Closed fist" }
+  }
+}
